@@ -126,6 +126,10 @@ pip install -r requirements.txt
 python main.py
 ```
 
+# Gerenciamento do Banco de Dados
+
+Para gerir o banco de dados você pode utilizar qualquer ferramenta que faça conexão com o banco disponível, como PgAdmin, DataGrip e afins.
+
 # Possiveis problemas
 - Caso encontre algum erro relacionado ao `pyaudio`, é necessário que faça a reinstalação dele no seu ambiente com `pip install -U pyaudio`
 - Ao rodar `docker compose up --build` e receber algum erro como esse: 

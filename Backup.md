@@ -1,4 +1,4 @@
-# Backup automático do banco de dados do serviço do WhatsApp
+# Backup automático do banco de dados
 
 ## Criação do script de backup
 

@@ -2,28 +2,7 @@
     Luna Assistente Virtual
 </h1>
 
-<p align="center">
-  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-projetos">Projetos</a>&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-sobre">Sobre</a>&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-</p>
-
 <img src="https://github.com/Luna-Virtual-Assistant/.github/assets/95248045/97c4cd54-799e-4ab0-aba4-7c2f88d313db" width="100%" />
-
-## 🔧 Tecnologias
-
-Esse projeto foi desenvolvido com:
-
-- [Node.js](https://nodejs.org/en/)
-- [Next.js](https://nextjs.org/)
-- [React](https://reactjs.org)
-- [React Native](https://facebook.github.io/react-native/)
-- [Expo](https://expo.io/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Prisma](https://www.prisma.io/)
-- [NativeBase](https://nativebase.io/)
-
-## 💻 Projetos
 
 A Luna é dividida em diversos módulos independentes, estes são:
 - Reconhecimento Vocal
